@@ -1453,6 +1453,16 @@
    ]
   }
  },
+ "shacl-inference-rules": {
+  "link": "https://w3c.github.io/data-shapes/shacl12-inference-rules/",
+  "title": "SHACL Inference Rules",
+  "w3c": {
+   "serie": "shacl-inference-rules",
+   "shortnames": [
+    "shacl12-inference-rules"
+   ]
+  }
+ },
  "shacl-ui": {
   "link": "https://w3c.github.io/data-shapes/shacl12-ui/",
   "title": "SHACL User Interfaces",
@@ -2743,7 +2753,8 @@
   "w3c": {
    "serie": "filter-effects",
    "shortnames": [
-    "filter-effects-1"
+    "filter-effects-1",
+    "filter-effects-2"
    ]
   }
  },
@@ -8554,16 +8565,6 @@
    ]
   }
  },
- "shacl-inference-rules": {
-  "title": "SHACL Inference Rules",
-  "link": "https://w3c.github.io/data-shapes/shacl12-inference-rules/",
-  "w3c": {
-   "serie": "shacl-inference-rules",
-   "shortnames": [
-    "shacl12-inference-rules"
-   ]
-  }
- },
  "vc-data-model-threat-model": {
   "title": "Verifiable Credentials Data Model Threat Model v2.1",
   "link": "https://w3c.github.io/vc-data-model/threat-model/",
@@ -8652,6 +8653,16 @@
    "serie": "animation-triggers",
    "shortnames": [
     "animation-triggers-1"
+   ]
+  }
+ },
+ "pointer-animations": {
+  "title": "Pointer-driven Animations Module",
+  "link": "https://drafts.csswg.org/pointer-animations-1/",
+  "w3c": {
+   "serie": "pointer-animations",
+   "shortnames": [
+    "pointer-animations-1"
    ]
   }
  }
