@@ -30,7 +30,8 @@
   "w3c": {
    "serie": "activitypub",
    "shortnames": [
-    "activitypub"
+    "activitypub10",
+    "activitypub11"
    ]
   }
  },
@@ -1680,6 +1681,16 @@
    "serie": "vc-di-bbs",
    "shortnames": [
     "vc-di-bbs"
+   ]
+  }
+ },
+ "vc-di-quantum-resistant": {
+  "link": "Quantum-Resistant Cryptosuites v1.0 (https://www.w3.org/TR/vc-di-quantum-resistant-1.0/)",
+  "title": "Quantum-Resistant Cryptosuites v1.0",
+  "w3c": {
+   "serie": "vc-di-quantum-resistant",
+   "shortnames": [
+    "vc-di-quantum-resistant-1.0"
    ]
   }
  },
@@ -8452,16 +8463,6 @@
    "serie": "threat-model-web",
    "shortnames": [
     "threat-model-web"
-   ]
-  }
- },
- "vc-di-quantum-resistant": {
-  "title": "Quantum-Resistant Cryptosuites v1.0",
-  "link": "https://w3c.github.io/vc-di-quantum-resistant/",
-  "w3c": {
-   "serie": "vc-di-quantum-resistant",
-   "shortnames": [
-    "vc-di-quantum-resistant-1.0"
    ]
   }
  },
