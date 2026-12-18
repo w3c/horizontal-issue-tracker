@@ -8043,7 +8043,8 @@
    "shortnames": [
     "openscreen-network"
    ]
-  }
+  },
+  "retired": true
  },
  "string-search": {
   "title": "String Searching",
@@ -8664,6 +8665,16 @@
    "serie": "pointer-animations",
    "shortnames": [
     "pointer-animations-1"
+   ]
+  }
+ },
+ "css-spatial": {
+  "title": "CSS Spatial Layout Module",
+  "link": "https://drafts.csswg.org/css-spatial-1/",
+  "w3c": {
+   "serie": "css-spatial",
+   "shortnames": [
+    "css-spatial-1"
    ]
   }
  }
